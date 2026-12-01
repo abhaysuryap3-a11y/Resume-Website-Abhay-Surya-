@@ -1,0 +1,1405 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Virtue Visions | A Life Purpose Academy</title>
+
+<meta name="description" content="Virtue Visions empowers students, educators and professionals through leadership, communication and personal development.">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #101f35;
+    --navy-light: #1b304d;
+    --gold: #c9a76a;
+    --gold-light: #e4d0a5;
+    --cream: #f8f6f0;
+    --white: #ffffff;
+    --text: #344154;
+    --muted: #778295;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 45px);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px #0002;
+}
+
+.navbar {
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.logo small {
+    display: block;
+    color: var(--gold);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: #e3e8ef;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-contact {
+    background: var(--gold);
+    color: var(--navy) !important;
+    padding: 11px 21px;
+    border-radius: 4px;
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: .5px;
+    transition: .3s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-gold:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid #ffffff90;
+    color: white;
+    margin-left: 12px;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(10,24,43,.97), rgba(10,24,43,.75)),
+        url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+    padding: 110px 0;
+}
+
+.hero-tag {
+    color: var(--gold-light);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 6vw, 72px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 em {
+    color: var(--gold-light);
+    font-style: normal;
+}
+
+.hero p {
+    color: #d5dce7;
+    font-size: 17px;
+    max-width: 620px;
+    margin-bottom: 35px;
+}
+
+/* STATISTICS */
+
+.stats {
+    background: var(--gold);
+    padding: 35px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.stat h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 38px;
+    color: var(--navy);
+}
+
+.stat p {
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--cream);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    min-height: 430px;
+    background:
+        linear-gradient(#10233a30, #10233a30),
+        url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=85');
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+}
+
+.about-content h2 {
+    font-size: 42px;
+    color: var(--navy);
+    margin: 12px 0 20px;
+}
+
+.about-content p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+/* AUDIENCE */
+
+.audience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.audience-card {
+    padding: 35px 20px;
+    background: var(--cream);
+    text-align: center;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.audience-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-7px);
+}
+
+.audience-card .symbol {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.audience-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.audience-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--navy);
+}
+
+.services .section-heading h2 {
+    color: white;
+}
+
+.services .section-heading p {
+    color: #b8c4d4;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: var(--navy-light);
+    padding: 35px 28px;
+    border: 1px solid #ffffff13;
+    transition: .3s;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+}
+
+.service-number {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.service-card h3 {
+    color: white;
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.service-card p {
+    color: #b8c4d4;
+    font-size: 14px;
+}
+
+/* VISION MISSION VALUES */
+
+.commitments {
+    background: var(--cream);
+}
+
+.commitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.commitment-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 5px;
+    box-shadow: 0 8px 30px #101f3509;
+    border-top: 3px solid var(--gold);
+}
+
+.commitment-card .letter {
+    font-size: 45px;
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+}
+
+.commitment-card h3 {
+    color: var(--navy);
+    font-size: 25px;
+    margin: 8px 0 15px;
+}
+
+.commitment-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* TEAM SECTION */
+
+.team {
+    background: white;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Individual team cards */
+
+.team-card {
+    background: var(--cream);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #eee9df;
+    transition: .35s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #101f3518;
+    border-color: var(--gold);
+}
+
+/* Consistent professional portrait dimensions */
+
+.team-photo {
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+    background: #e9e5dc;
+}
+
+.team-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 25%;
+    transition: transform .5s;
+}
+
+.team-card:hover .team-photo img {
+    transform: scale(1.04);
+}
+
+/* Team names and positions */
+
+.team-details {
+    padding: 25px 15px 30px;
+    border-top: 3px solid var(--gold);
+}
+
+.team-details h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.team-details p {
+    color: #a17b3e;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* CLIENTS */
+
+.clients {
+    background: var(--cream);
+}
+
+.client-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.client {
+    background: white;
+    padding: 28px 15px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    min-height: 95px;
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 800;
+    border: 1px solid #e9e5dc;
+    transition: .3s;
+}
+
+.client:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.cta h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.cta p {
+    color: #c3ccda;
+    margin: 0 auto 30px;
+    max-width: 600px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+}
+
+.contact-info h3 {
+    color: var(--navy);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    margin: 23px 0;
+}
+
+.contact-item strong {
+    color: var(--navy);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.contact-item p,
+.contact-item a {
+    color: var(--muted);
+}
+
+.contact-item a:hover {
+    color: var(--gold);
+}
+
+.contact-panel {
+    background: var(--cream);
+    padding: 40px;
+    border-radius: 5px;
+}
+
+.contact-panel h3 {
+    color: var(--navy);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.contact-panel p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.contact-panel .btn {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0a1729;
+    color: #b8c4d4;
+    padding: 35px 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+footer .logo {
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+/* WHATSAPP FLOATING BUTTON */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    background: #25D366;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 5px 20px #0003;
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-4px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 850px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 25px;
+        gap: 22px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .audience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .commitment-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .team-photo {
+        height: 400px;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .container {
+        width: 91%;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .btn {
+        padding: 13px 18px;
+        margin: 5px 0;
+    }
+
+    .btn-outline {
+        margin-left: 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .stat h2 {
+        font-size: 32px;
+    }
+
+    .audience-grid,
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .client-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .about-image {
+        min-height: 300px;
+    }
+
+    .contact-panel {
+        padding: 25px;
+    }
+
+    .team-photo {
+        height: 360px;
+    }
+
+    .whatsapp-float {
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            Virtue Visions
+            <small>A Life Purpose Academy</small>
+        </a>
+
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#about" onclick="closeMenu()">About</a>
+            <a href="#services" onclick="closeMenu()">Services</a>
+            <a href="#commitments" onclick="closeMenu()">Our Values</a>
+            <a href="#team" onclick="closeMenu()">Our Team</a>
+            <a href="#contact" class="nav-contact" onclick="closeMenu()">Contact Us</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                Discover • Develop • Transform
+            </span>
+
+            <h1>
+                Discover Your Purpose.<br>
+                Develop Your <em>Potential.</em>
+            </h1>
+
+            <p>
+                Empowering students, educators, professionals and aspiring
+                entrepreneurs through leadership, communication and holistic
+                personal development.
+            </p>
+
+            <a href="#services" class="btn btn-gold">
+                EXPLORE OUR PROGRAMS
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                CONTACT NOW
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+
+<section class="stats">
+
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <h2>100+</h2>
+            <p>Prestigious Clients</p>
+        </div>
+
+        <div class="stat">
+            <h2>12,000+</h2>
+            <p>Students Trained</p>
+        </div>
+
+        <div class="stat">
+            <h2>1,800+</h2>
+            <p>Workshops Conducted</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT US -->
+
+<section class="section about" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+        <div class="about-content">
+
+            <span class="eyebrow">Who We Are</span>
+
+            <h2>Transforming Potential Into Purpose</h2>
+
+            <p>
+                Virtue Visions is a Life-Purpose Academy dedicated to unlocking
+                hidden potential and empowering individuals through holistic
+                skill development.
+            </p>
+
+            <p>
+                Founded by Vidya M. Purushotham, an experienced educator and
+                certified corporate trainer, the academy has been shaping
+                futures through impactful training since 2021.
+            </p>
+
+            <a href="#contact" class="btn btn-gold">
+                CONNECT WITH US
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHO WE SERVE -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Who We Empower</span>
+
+            <h2>Growth For Every Journey</h2>
+
+            <p>
+                We help individuals build the skills, confidence and mindset
+                to thrive in life and work.
+            </p>
+
+        </div>
+
+        <div class="audience-grid">
+
+            <div class="audience-card">
+                <div class="symbol">🎓</div>
+                <h3>Students</h3>
+                <p>Building confidence, communication and future-ready skills.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">📚</div>
+                <h3>Educators</h3>
+                <p>Developing impactful teaching, mentoring and leadership abilities.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">💼</div>
+                <h3>Professionals</h3>
+                <p>Strengthening workplace communication and leadership.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">🚀</div>
+                <h3>Aspiring Entrepreneurs</h3>
+                <p>Developing confidence, vision and entrepreneurial skills.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section services" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>What We Offer</span>
+
+            <h2>Our Services</h2>
+
+            <p>
+                Experiential learning and professional development programs
+                designed to create lasting transformation.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <span class="service-number">01 / WORKSHOPS</span>
+                <h3>Certified Workshops</h3>
+                <p>
+                    Interactive online and offline workshops that build
+                    practical skills, confidence and professional capabilities.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">02 / GUIDANCE</span>
+                <h3>Psychometric Counselling</h3>
+                <p>
+                    Assessment-based guidance to understand strengths,
+                    interests and personal development opportunities.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">03 / CORPORATE</span>
+                <h3>Corporate Training</h3>
+                <p>
+                    Workplace development programs focused on leadership,
+                    teamwork, communication and professional effectiveness.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">04 / COMMUNICATION</span>
+                <h3>Public Speaking Course</h3>
+                <p>
+                    Overcome stage fear, express ideas clearly and become
+                    a confident and impactful speaker.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">05 / DEVELOPMENT</span>
+                <h3>Soft Skills Training</h3>
+                <p>
+                    Enhance interpersonal skills, emotional intelligence,
+                    adaptability and professional communication.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">06 / LEADERSHIP</span>
+                <h3>Personal Growth</h3>
+                <p>
+                    Develop self-awareness, purpose, confidence and
+                    leadership qualities for meaningful growth.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VISION MISSION VALUES -->
+
+<section class="section commitments" id="commitments">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Our Core Commitments</span>
+
+            <h2>What Guides Us</h2>
+
+            <p>
+                Our foundation for empowering people and creating
+                meaningful change.
+            </p>
+
+        </div>
+
+        <div class="commitment-grid">
+
+            <div class="commitment-card">
+
+                <div class="letter">01</div>
+
+                <h3>Vision</h3>
+
+                <p>
+                    To inspire individuals to discover their potential,
+                    become confident leaders and live purposeful lives
+                    while contributing positively to society.
+                </p>
+
+            </div>
+
+            <div class="commitment-card">
+
+                <div class="letter">02</div>
+
+                <h3>Mission</h3>
+
+                <p>
+                    To strengthen communication, soft skills and leadership
+                    through experiential learning, enabling individuals
+                    to grow personally and professionally.
+                </p>
+
+            </div>
+
+            <div class="commitment-card">
+
+                <div class="letter">03</div>
+
+                <h3>Values</h3>
+
+                <p>
+                    We believe in Visionary thinking, Value-driven action,
+                    Vitality in learning, Volunteerism in service and
+                    Voice for self-expression.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OUR TEAM WITH ACTUAL PHOTOGRAPHS -->
+
+<section class="section team" id="team">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>The People Behind The Vision</span>
+
+            <h2>Meet Our Team</h2>
+
+            <p>
+                A dedicated team committed to empowering individuals
+                and transforming lives.
+            </p>
+
+        </div>
+
+        <div class="team-grid">
+
+            <!-- VIDYA M PURUSHOTHAM -->
+
+            <div class="team-card">
+
+                <div class="team-photo">
+
+                    <img
+                        src="https://i.ibb.co/Lzhxh9T7/mummy-photo.jpg"
+                        alt="Vidya M Purushotham - Founder and CEO"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="team-details">
+
+                    <h3>Vidya M Purushotham</h3>
+
+                    <p>Founder & CEO</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- DR AJAY TS -->
+
+            <div class="team-card">
+
+                <div class="team-photo">
+
+                    <img
+                        src="https://i.ibb.co/WWqZJs3h/ajay-sir.jpg"
+                        alt="Dr Ajay TS - Chief Operating Officer"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="team-details">
+
+                    <h3>Dr Ajay TS</h3>
+
+                    <p>Chief Operating Officer</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- LAVANYA R -->
+
+            <div class="team-card">
+
+                <div class="team-photo">
+
+                    <img
+                        src="https://i.ibb.co/tMKbvts4/lavanya-imagew.jpg"
+                        alt="Lavanya R - Psychologist"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="team-details">
+
+                    <h3>Lavanya R</h3>
+
+                    <p>Psychologist</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OUR CLIENTS -->
+
+<section class="section clients">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Trusted Partnerships</span>
+
+            <h2>Our Clients</h2>
+
+            <p>
+                We are proud to have worked with organisations
+                and institutions across different sectors.
+            </p>
+
+        </div>
+
+        <div class="client-grid">
+
+            <div class="client">Capgemini</div>
+            <div class="client">HITACHI</div>
+            <div class="client">YULU</div>
+            <div class="client">Ramaiah College</div>
+            <div class="client">St. Claret College</div>
+            <div class="client">P&G</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <span class="eyebrow">Your Journey Begins Here</span>
+
+        <h2>
+            Invest In Yourself.<br>
+            Transform Your Future.
+        </h2>
+
+        <p>
+            Every individual has untapped potential.
+            Let's discover yours and turn it into meaningful action.
+        </p>
+
+        <a href="#contact" class="btn btn-gold">
+            CONTACT US NOW →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Let's Connect</span>
+
+            <h2>Get In Touch With Us</h2>
+
+            <p>
+                Have questions about our programs or training?
+                We'd love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+
+                    <strong>📍 Our Location</strong>
+
+                    <p>
+                        Soundarya Layout, Sidedahalli,
+                        Bangalore, Karnataka, India
+                    </p>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <strong>📞 Call Us</strong>
+
+                    <a href="tel:+919035427938">
+                        9035427938
+                    </a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <strong>🌐 Academy</strong>
+
+                    <p>
+                        Virtue Visions – A Life Purpose Academy
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-panel">
+
+                <h3>Ready To Begin?</h3>
+
+                <p>
+                    Whether you are a student, educator, professional
+                    or organisation, take the first step towards growth.
+                </p>
+
+                <a href="tel:+919035427938" class="btn btn-gold">
+                    CALL US NOW →
+                </a>
+
+                <br><br>
+
+                <a
+                    href="https://wa.me/919035427938?text=Hello%20Virtue%20Visions%2C%20I%20would%20like%20to%20know%20more%20about%20your%20programs."
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-gold"
+                >
+                    CHAT ON WHATSAPP
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="logo">
+            Virtue Visions
+            <small>A Life Purpose Academy</small>
+        </div>
+
+        <p>Discover Your Purpose. Develop Your Potential.</p>
+
+        <p>
+            © 2026 Virtue Visions. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+    href="https://wa.me/919035427938"
+    target="_blank"
+    rel="noopener"
+    class="whatsapp-float"
+>
+    WhatsApp Us
+</a>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu() {
+
+    document.getElementById("navLinks")
+    .classList.toggle("active");
+
+}
+
+function closeMenu() {
+
+    document.getElementById("navLinks")
+    .classList.remove("active");
+
+}
+
+</script>
+
+</body>
+</html>
